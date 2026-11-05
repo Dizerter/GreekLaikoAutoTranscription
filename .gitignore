@@ -218,3 +218,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# ─── Laika-transcribe: project-specific ──────────────────────────
+
+# Audio (tracked by DVC, not Git)
+data/raw/*
+data/stems/*
+data/midi/*
+data/scores/*
+!data/**/.gitkeep
+*.wav
+*.mp3
+*.flac
+*.m4a
+
+# Model weights
+models/
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Local secrets / overrides
+.env
+config/local.yaml
